@@ -1,17 +1,27 @@
-#include <iostream>
-# include <unordered_map>
+# include <iostream>
 using namespace std;
+void twosum(int nums[],int n, int target) {
+     for(int i=0;i<n;i++){
+        int number =target-nums[i];
+        for(int j=i+1;j<n;j++)
+    { if(nums[j]==number){
+        cout << "[" << i << ", " << j << "]" << endl;
+        
+            }}
+        }
+    }
 int main (){
-    unordered_map<char,int> freq;
+   int target;
+    int length;
+    cout<<"enter your array size"<<endl;
+    cin>>length;
+    cout<<"enter array ";
+     int *nums = new int[length];  
+    for(int i=0;i<length;i++)
+    {cin>>nums[i];}
+    cout << "Enter target: ";
+    cin >> target;
 
-string s = "aabbc";
-
-for(char c : s) {
-    freq[c]++;   // count each char
-}
-
-cout << freq['a'] << endl; // 2
-cout << freq['b'] << endl; // 2
-cout << freq['c'] << endl; // 1
-return 0;
+    twosum(nums,length,target);
+    return 0;
 }
