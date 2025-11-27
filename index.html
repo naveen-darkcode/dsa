@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Naveen Kumar - Persona</title>
+
+    <!-- ===== CSS INSIDE HTML ===== -->
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 700px;
+            margin: 30px auto;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .box {
+            margin-bottom: 20px;
+            padding: 15px;
+            border-left: 4px solid #007bff;
+            background: #fafafa;
+        }
+
+        button {
+            display: block;
+            margin: 20px auto;
+            padding: 10px 20px;
+            border: none;
+            background: #007bff;
+            color: white;
+            cursor: pointer;
+            border-radius: 4px;
+        }
+
+        button:hover {
+            background: #0056b3;
+        }
+    </style>
+
+</head>
+<body>
+
+    <div class="container">
+        <h1>My Persona</h1>
+
+        <section class="box">
+            <h2>About Me</h2>
+            <p>Hello! I'm <b>Naveen Kumar</b>, a second-year Computer Science student at Dayananda Sagar College. I enjoy learning new technologies and working on practical projects.</p>
+        </section>
+
+        <section class="box">
+            <h2>Skills</h2>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>C++</li>
+                <li>Problem Solving</li>
+                <li>Basic IoT & Hardware Projects</li>
+            </ul>
+        </section>
+
+        <section class="box">
+            <h2>Hobbies</h2>
+            <p>Gym, coding, tech projects, music, and exploring new tools.</p>
+        </section>
+
+        <section class="box">
+            <h2>Goal</h2>
+            <p>To become a skilled software engineer and build AI-powered smart systems.</p>
+        </section>
+
+        <button onclick="showMessage()">Click Me</button>
+        <p id="message"></p>
+    </div>
+
+    <!-- ===== JAVASCRIPT INSIDE HTML ===== -->
+    <script>
+        function showMessage() {
+            document.getElementById("message").innerText = "Thanks for viewing my Persona!";
+        }
+    </script>
+
+</body>
+</html>
